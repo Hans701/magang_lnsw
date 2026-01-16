@@ -1,0 +1,28 @@
+{
+    "apps": [
+        {
+            "name": "INSW-TRAINING",
+            "script": "index.js",
+            "ignore_watch": [
+                "node_modules"
+            ],
+            "watch_options": {
+                "followSymlinks": false
+            },
+            "exect_mode": "cluster",
+            "watch": true,
+            "max_memory_restart": "150M",
+            "instances": 1,
+            "env_test": {
+                "NODE_ENV": "testing",
+                "DB_HOST": "10.239.9.12",
+                "DB_DIALECT": "postgres",
+                "DB_USER": "devgen2",
+                "DB_PASS": "R@has14",
+                "DB_PORT": 5432,
+                "DB_DATABASE": "nswdbgen2",
+                "PORT": 3000
+            }
+        }
+    ]
+}
